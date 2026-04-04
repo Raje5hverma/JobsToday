@@ -1,4 +1,4 @@
-# 💼 JobsToday
+# 💼 HireSmart
 
 HireSmart is a web application designed to simplify job applications and postings.  
 It provides a seamless experience for candidates and recruiters with secure authentication, efficient API performance, and automated meeting scheduling.
