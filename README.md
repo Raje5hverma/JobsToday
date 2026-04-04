@@ -1,6 +1,6 @@
 # 💼 JobsToday
 
-Jobs is a web application designed to simplify job applications and postings.  
+HireSmart is a web application designed to simplify job applications and postings.  
 It provides a seamless experience for candidates and recruiters with secure authentication, efficient API performance, and automated meeting scheduling.
 
 ## Table of Content
@@ -33,27 +33,3 @@ The application is built with **Spring Boot** and follows a modular, secure desi
 
 ---
 
-## Run Locally
-Clone the Project
-```bash
-git clone https://github.com/manasagar/Jobs.git
-cd Jobs
-```
-Start backend
-```bash
-cd backend
-./mvnw clean install
-./mvnw spring-boot:run
-```
-Start frontend
-```bash
-cd frontend/my-app
-npm install
-npm start
-```
-## Demo
-https://www.youtube.com/watch?v=BA5oAzJL3zM
-
-
-Part2 (additional ai features not yet deployed)
-https://youtu.be/pGDqsWdbu0I
